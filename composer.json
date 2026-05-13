@@ -1,6 +1,6 @@
 {
     "name": "juststeveking/state-machine",
-    "description": "A simple state-machine implemention in PHP",
+    "description": "A small, framework-agnostic PHP state machine for modeling valid transitions between states.",
     "type": "library",
     "license": "MIT",
     "autoload": {
