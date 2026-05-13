@@ -1,0 +1,55 @@
+{
+    "name": "juststeveking/state-machine",
+    "description": "A simple state-machine implemention in PHP",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "JustSteveKing\\StateMachine\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "JustSteveKing\\StateMachine\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "role": "Developer",
+            "name": "Steve McDougall",
+            "email": "steve@juststeveking.com",
+            "homepage": "https://juststeveking.link/"
+        }
+    ],
+    "require": {
+        "php": "^8.5",
+        "illuminate/collections": "^13.9"
+    },
+    "require-dev": {
+        "roave/security-advisories": "dev-latest",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^13.1",
+        "laravel/pint": "^1.29"
+    },
+    "scripts": {
+        "lint": [
+            "./vendor/bin/pint --test"
+        ],
+        "pint": [
+            "./vendor/bin/pint"
+        ],
+        "test": [
+            "./vendor/bin/phpunit --testdox"
+        ],
+        "stan": [
+            "./vendor/bin/phpstan analyse --memory-limit=-1"
+        ]
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "classmap-authoritative": true
+    }
+}
